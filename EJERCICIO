@@ -1,0 +1,19 @@
+<link rel="stylesheet" href="estilo-maquetado.css">
+  <body>
+    <h1>Maquetado web</h1>
+    <div class="padre">
+      <div class="hijo1">hijo1</div>
+      <div class="hijo2">hijo2</div>
+      <div class="hijo3">hijo3</div>
+      <div class="hijo4">hijo4</div>
+      <div class="hijo5">hijo5</div>
+      <div class="hijo6">hijo6</div>
+      <div class="hijo7">hijo7</div>
+      <div class="hijo8">hijo8</div>
+      <div class="hijo9">hijo9</div>
+      <div class="hijo10">hijo10</div>
+      <div class="hijo11">hijo11</div>
+      <div class="hijo12">hijo12</div>
+    </div>
+  </body>
+</html>
